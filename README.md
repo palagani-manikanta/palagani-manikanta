@@ -10,6 +10,12 @@ B.Tech student in Artificial Intelligence and Data Science at Amrita Vishwa Vidy
 
 **[customer-churn-prediction](https://github.com/palagani-manikanta/customer-churn-prediction)** — telecom churn prediction with EDA, feature engineering, and classical ML models.
 
+**Tools I use**
+
+- Data and ML: Python, SQL, Pandas, NumPy, scikit-learn, PyTorch, Matplotlib, Seaborn, Jupyter
+- Web and backend: TypeScript, Next.js, Express, Prisma, PostgreSQL
+- Workflow: Git, Docker
+
 **Currently learning:** SQL (joins through window functions), statistics and hypothesis testing, and applied data analysis.
 
 **Links:** [Portfolio](https://palagani-manikanta.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/manikanta-palagani/)
